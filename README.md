@@ -1,3 +1,5 @@
+![Agent Harness](docs/banner.svg)
+
 # Agent Harness — le harnais local
 
 A small program installed on a Windows, Mac or Linux computer that
