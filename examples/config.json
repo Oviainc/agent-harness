@@ -1,0 +1,9 @@
+{
+  "comment": "Example MCP client configuration (stdio transport). Point command/args at the installed harness; --root is the only folder the agent can touch.",
+  "mcpServers": {
+    "agent-harness": {
+      "command": "python",
+      "args": ["-m", "agent_harness", "--root", "C:\\Users\\you\\AgentFolder"]
+    }
+  }
+}
