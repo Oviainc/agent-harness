@@ -1,0 +1,9 @@
+{
+  "comment": "Gemini CLI — free with a personal Google account (generous free quota, no card). Merge this mcpServers block into ~/.gemini/settings.json, then run: gemini  — the harness tools appear in the session.",
+  "mcpServers": {
+    "agent-harness": {
+      "command": "python",
+      "args": ["-m", "agent_harness", "--root", "/home/you/agent-folder"]
+    }
+  }
+}

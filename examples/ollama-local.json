@@ -1,0 +1,6 @@
+{
+  "comment": "Fully free, no account at all: a local model served by Ollama on the same machine drives the same tools through any MCP-capable local client. Nothing leaves the computer; capability depends on the local model size.",
+  "route": "local model (Ollama) -> MCP client on the machine -> agent_harness (stdio)",
+  "cost": "$0 forever",
+  "account": "none"
+}

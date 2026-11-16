@@ -49,6 +49,25 @@ python -m agent_harness --root ./agent-folder
 
 Client configuration example: `examples/config.json`.
 
+## Works with free accounts — no paid plan required
+
+Design rule: the harness must be usable end to end on **free**
+accounts. The working free routes, all stdio MCP:
+
+| Route | Account needed | Cost |
+|---|---|---|
+| Gemini CLI | personal Google account | free tier, generous quota, no card |
+| Claude desktop app | free plan | $0 — local MCP servers work on the free plan |
+| Local model via Ollama | none at all | $0 forever, fully offline |
+
+Ready-made configs for each route are in `examples/`.
+
+**The honest limit:** the free *web chat* pages (the free tiers of the
+big chat sites) offer no plug for local tools — a web page cannot
+attach to a program on the computer, on any vendor. The free routes
+that genuinely connect are the desktop apps and CLIs above, plus
+local models. No route in this table needs a paid API key.
+
 ## Tests
 
 ```bash

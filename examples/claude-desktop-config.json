@@ -1,0 +1,9 @@
+{
+  "comment": "Claude desktop app — local MCP servers work on the free plan. Windows: merge into %APPDATA%\\Claude\\claude_desktop_config.json — macOS: ~/Library/Application Support/Claude/claude_desktop_config.json. Restart the app after editing.",
+  "mcpServers": {
+    "agent-harness": {
+      "command": "python",
+      "args": ["-m", "agent_harness", "--root", "C:\\Users\\you\\AgentFolder"]
+    }
+  }
+}
