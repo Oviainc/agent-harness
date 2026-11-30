@@ -1,4 +1,32 @@
-![Agent Harness](docs/banner.svg)
+![Ovia Inc — Agent Harness banner](docs/banner.svg)
+
+> OVIA original: this repository is designed and built by OVIA, not a fork. The code, the documentation and the safety shape are ours, published in the open under the Apache License 2.0.
+
+# Agent Harness, an OVIA original
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+The Agent Harness is a small program installed on a Windows, Mac or Linux computer that lets an AI agent work on that machine, inside one folder the owner chooses, with every action written to an audit log. It speaks MCP over stdio, so any MCP-speaking client or agent runtime can drive it, and the model behind the client can be any frontier LLM: the harness knows tools, not vendors. Its safety shape is the product: one allowed root enforced by path resolution, a command allowlist set by the owner, and an audit log appended before any result returns.
+
+The harness is the front door of the OVIA managed AI operations line. An agent that answers, schedules and follows up needs hands on a real machine at some point, and those hands need bounds an owner can read in one sitting. The same shape serves context engineering, where the allowed root is the working context made physical, and the audit log serves the records and proof side of the data line: every action an agent took, in order, on disk.
+
+## Story
+
+The harness began with a gap in the agent shelf. Runtimes and frameworks were plentiful, but the last step, an agent touching files and commands on a person's own computer, usually rested on policy text rather than construction. We built the bridge the other way around: refuse by construction outside the chosen folder, run only what the owner listed, and log everything before returning a result, so the record exists even when the answer is a refusal.
+
+Version 0.1 is a working prototype, verified end to end with a self-test that drives a full MCP session: handshake, tool calls, sandbox escape refusal, allowlist refusal, audit log verification. The roadmap in the project documentation below carries the relay and installer steps. The full project documentation follows.
+
+## Français
+
+Ce dépôt est un original OVIA, conçu et construit par OVIA, et non un fork; le code et la documentation sont publiés sous la licence Apache 2.0. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. Le harnais est un petit programme installé sur un ordinateur Windows, Mac ou Linux qui permet à un agent IA de travailler sur cette machine, dans un seul dossier choisi par le propriétaire, avec chaque action inscrite dans un journal d'audit. Il parle MCP sur stdio, applique une racine autorisée unique et une liste de commandes permises, et constitue la porte d'entrée de la ligne OVIA d'opérations IA gérées.
+
+## Español
+
+Este repositorio es un original de OVIA, diseñado y construido por OVIA, y no un fork; el código y la documentación se publican bajo la licencia Apache 2.0. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. El arnés es un programa pequeño instalado en un ordenador Windows, Mac o Linux que permite a un agente de IA trabajar en esa máquina, dentro de una sola carpeta elegida por el propietario, con cada acción registrada en un diario de auditoría. Habla MCP sobre stdio, aplica una raíz permitida única y una lista de comandos autorizados, y constituye la puerta de entrada de la línea de operaciones de IA gestionadas de OVIA.
+
+---
 
 # Agent Harness — le harnais local
 
